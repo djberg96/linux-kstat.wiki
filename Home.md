@@ -8,7 +8,7 @@ gem install linux-kstat
 
 ### Bundler
 
-If you have trouble install this gem via bundler, please try this:
+If you have trouble installing this gem via bundler, please try this:
 
 `bundle config specific_platform true`
 
