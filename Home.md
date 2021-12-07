@@ -16,7 +16,7 @@ Then attempt to install again.
 
 ## Synopsis
 
-```
+```ruby
 # require 'linux-kstat' will also work
 require 'linux/kstat'
 
