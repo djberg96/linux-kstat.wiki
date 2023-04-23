@@ -32,4 +32,4 @@ The values for most of the keys are a single numeric value. However, in the case
 
 ### Information about /proc/stat
 
-See http://www.linuxhowtos.org/System/procstat.htm for more information about the meaning of each of the fields.
+See [linuxhowto](http://www.linuxhowtos.org/System/procstat.htm) for more information about the meaning of each of the fields.
